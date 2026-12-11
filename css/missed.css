@@ -1,0 +1,112 @@
+/* =========================================================
+   Section 3: What waiting costs (css/missed.css)
+   Dark section. Headline + closing line + CTA on the left,
+   six missed-opportunity rows on the right.
+   ========================================================= */
+.missed {
+  position: relative;
+  overflow: hidden;
+  background: var(--deep);
+  color: #fff;
+}
+/* soft static glow (no motion) */
+.missed::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(640px circle at 88% 8%, rgba(124, 58, 237, .38), transparent 62%),   /* --p6 */
+    radial-gradient(520px circle at 6% 96%, rgba(91, 33, 182, .45), transparent 62%);    /* --p */
+}
+/* faint dot grid, same pattern as the hero */
+.missed::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(196, 181, 253, .18) 1.2px, transparent 1.7px);
+  background-size: 34px 34px;
+  -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse at 70% 40%, #000 20%, transparent 75%);
+}
+.missed .wrap { position: relative; z-index: 1; }
+
+.missed-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 64px;
+  align-items: start;
+}
+
+/* ---------- Left column ---------- */
+.missed-side { position: sticky; top: calc(var(--nav-h) + 32px); }
+.missed .missed-head {
+  color: #fff;
+  font-size: clamp(30px, 3.6vw, 44px);
+  line-height: 1.14;
+  letter-spacing: -.6px;
+}
+.missed-close { margin-top: 32px; }
+.missed-close p {
+  max-width: 420px;
+  font-size: 19px;
+  line-height: 1.55;
+  font-weight: 600;
+  color: var(--p1);
+}
+.missed-close .btn { margin-top: 26px; padding: 16px 34px; font-size: 16px; }
+
+/* ---------- Right column: the six rows ---------- */
+.missed-list { list-style: none; }
+.missed-item {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 18px;
+  padding: 26px 0;
+  border-top: 1px solid rgba(196, 181, 253, .2);
+}
+.missed-item:last-child { border-bottom: 1px solid rgba(196, 181, 253, .2); }
+.missed-item:first-child { padding-top: 0; border-top: 0; }
+
+.missed-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(196, 181, 253, .4);
+  color: var(--p3);
+}
+.missed-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.missed-item h3 {
+  margin-bottom: 6px;
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #fff;
+}
+.missed-item p { font-size: 15.5px; line-height: 1.65; color: rgba(237, 233, 254, .8); } /* --p1 at 80% */
+
+/* ---------- Tablet and phone: stack, closing line and button go last ---------- */
+@media (max-width: 900px) {
+  .missed-layout { display: flex; flex-direction: column; gap: 0; }
+  .missed-side { display: contents; }
+  .missed-head { order: 1; margin-bottom: 36px; }
+  .missed-list { order: 2; }
+  .missed-close { order: 3; margin-top: 40px; }
+  .missed-item:first-child { padding-top: 26px; border-top: 1px solid rgba(196, 181, 253, .2); }
+}
+@media (max-width: 600px) {
+  .missed-item { grid-template-columns: 38px minmax(0, 1fr); gap: 14px; }
+  .missed-icon { width: 38px; height: 38px; }
+  .missed-icon svg { width: 19px; height: 19px; }
+}

@@ -1,0 +1,99 @@
+/* =========================================================
+   Global styles for ionQbe (css/styles.css)
+   Only things used across ALL pages live here:
+   design tokens, reset, base typography, layout helpers, buttons.
+   Anything specific to one section/component goes in that
+   component's own .css file (navbar.css, hero.css, ...).
+   ========================================================= */
+
+/* ionQbe brand palette (from ionqbe.com) */
+:root {
+  --p: #5B21B6;
+  --p6: #7C3AED;
+  --p3: #C4B5FD;
+  --p1: #EDE9FE;
+  --p0: #F7F5FF;
+  --deep: #1E0B4B;
+  --c: #1F2937;
+  --g: #6B7280;
+  --line: #E5E7EB;
+  --amber: #FCB900;
+  --green: #16A34A;
+  --note-bg: #FFF8DB;
+  --note-line: #E0B100;
+  --wrap: 1120px;
+}
+
+/* Fonts: copy your Montserrat .woff2 files into the /fonts folder next to /css.
+   Paths are relative to this file (css/styles.css). */
+@font-face {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/montserrat-v31-latin-regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/montserrat-v31-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/montserrat-v31-latin-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/montserrat-v31-latin-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/montserrat-v31-latin-800.woff2') format('woff2');
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Montserrat, "Segoe UI", Arial, sans-serif; color: var(--c); background: #fff; line-height: 1.6; font-size: 16px; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+section { padding: 80px 0; }
+section[id] { scroll-margin-top: 72px; }
+
+h2 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.2; font-weight: 800; color: var(--deep); letter-spacing: -.3px; }
+.eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--p6); margin-bottom: 12px; }
+.lead { font-size: 18px; color: var(--g); max-width: 680px; margin-top: 14px; }
+.center { text-align: center; }
+.center .lead { margin-left: auto; margin-right: auto; }
+
+.btn { display: inline-block; padding: 13px 24px; border-radius: 999px; font-weight: 700; font-size: 15px; transition: transform .15s, box-shadow .15s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--amber); color: var(--deep); box-shadow: 0 6px 18px rgba(252,185,0,.3); }
+.btn-light { background: #fff; color: var(--p); }
+.btn-ghost { border: 2px solid rgba(255,255,255,.55); color: #fff; }
+.btn-ghost:hover { background: rgba(255,255,255,.1); }
+.btn-purple { background: var(--p); color: #fff; }
+.btn-purple:hover { background: var(--p6); }
+.btn-outline { border: 2px solid var(--p); color: var(--p); }
+
+/* Visible keyboard focus on every link and button */
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--p3); outline-offset: 3px; }
+
+/* Responsive (global parts only) */
+@media (max-width: 760px) {
+  section { padding: 60px 0; }
+}
+@media (max-width: 600px) {
+  .wrap { padding: 0 16px; }
+}

@@ -1,0 +1,94 @@
+/* =========================================================
+   Hero (css/hero.css)
+   Dark brand background with a field of wireframe cubes that
+   drifts toward the mouse (js/hero.js sets the transforms).
+   ========================================================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: calc(var(--nav-h) + 40px) 0 72px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(150deg, var(--deep) 0%, var(--deep) 38%, var(--p) 150%);
+}
+
+/* ---------- Text ---------- */
+.hero-inner { position: relative; z-index: 2; width: 100%; }
+.hero-title {
+  max-width: 760px;
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  color: #fff;
+}
+.hero-sub {
+  max-width: 620px;
+  margin-top: 24px;
+  font-size: clamp(16px, 1.6vw, 19px);
+  line-height: 1.65;
+  color: var(--p1);
+}
+.hero-cta { margin-top: 38px; padding: 16px 34px; font-size: 16px; }
+
+/* ---------- Background ---------- */
+.hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+/* Keeps the text readable over the brighter right side */
+.hero-bg::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(30, 11, 75, .6) 0%, rgba(30, 11, 75, .15) 55%, transparent 80%);
+}
+.hero-bg-defs { position: absolute; width: 0; height: 0; }
+
+/* Layers are larger than the hero so they never show an edge when they move */
+.layer { position: absolute; inset: -110px; will-change: transform; }
+.layer-glow {
+  background:
+    radial-gradient(620px circle at 22% 32%, rgba(124, 58, 237, .50), transparent 62%),   /* --p6 */
+    radial-gradient(520px circle at 82% 22%, rgba(196, 181, 253, .22), transparent 62%),  /* --p3 */
+    radial-gradient(560px circle at 70% 88%, rgba(252, 185, 0, .13), transparent 62%);    /* --amber */
+}
+.layer-grid {
+  background-image: radial-gradient(rgba(196, 181, 253, .26) 1.2px, transparent 1.7px);
+  background-size: 34px 34px;
+  -webkit-mask-image: radial-gradient(ellipse at 60% 50%, #000 25%, transparent 78%);
+  mask-image: radial-gradient(ellipse at 60% 50%, #000 25%, transparent 78%);
+}
+
+/* Cubes: the outer element is moved by JS, the inner svg floats by CSS */
+.cube { position: absolute; will-change: transform; }
+.cube svg {
+  display: block;
+  width: 100%; height: auto;
+  overflow: visible;
+  animation: cube-float var(--dur, 30s) ease-in-out infinite alternate;
+  animation-delay: var(--delay, 0s);
+}
+.cube use { fill: var(--fill, rgba(124, 58, 237, .10)); stroke: var(--stroke, var(--p3)); stroke-width: 1.4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.cube--amber { --stroke: var(--amber); --fill: rgba(252, 185, 0, .07); }
+.cube--far  { opacity: .28; }
+.cube--mid  { opacity: .5; }
+.cube--near { opacity: .8; --fill: rgba(124, 58, 237, .16); }
+
+@keyframes cube-float {
+  from { transform: translateY(-9px) rotate(-2deg); }
+  to   { transform: translateY(9px)  rotate(2deg); }
+}
+
+/* ---------- Responsive and accessibility ---------- */
+@media (max-width: 760px) {
+  .hero { padding-bottom: 56px; }
+  .hero-title { letter-spacing: -.6px; }
+  .hero-cta { padding: 15px 28px; }
+  .cube--hide-sm { display: none; }
+  .cube--near { width: 118px !important; }
+  .cube--mid  { width: 72px !important; }
+  .hero-bg::after { background: linear-gradient(180deg, rgba(30, 11, 75, .55), rgba(30, 11, 75, .25)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cube svg { animation: none; }
+}

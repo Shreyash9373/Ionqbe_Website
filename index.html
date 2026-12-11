@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ionQbe | Be the college that produces founders</title>
+  <meta name="description" content="ionQbe runs a structured startup programme inside your university, with no extra load on your faculty.">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/benefits.css">
+  <link rel="stylesheet" href="css/missed.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/partners.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="wrap navbar-inner">
+      <a class="logo" href="index.html" aria-label="ionQbe home">
+        <!-- LOGO PLACEHOLDER: replace the src below with the path to your logo file.
+             If the file is missing, the text "ionQbe" is shown instead. -->
+        <img src="images/logo.png" alt="ionQbe" width="140" height="40">
+      </a>
+      <!-- Opens an email draft to ionQbe (the full link is built in js/contact.js) -->
+      <a class="btn btn-primary navbar-cta" href="mailto:info@ionqbe.com" data-contact="university">Start Building Founders</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+
+      <!-- Moving background (decorative). Elements with data-depth follow the mouse. -->
+      <div class="hero-bg" aria-hidden="true">
+        <svg class="hero-bg-defs" focusable="false">
+          <defs>
+            <symbol id="cube" viewBox="0 0 100 100">
+              <polygon points="50,6 90,28 90,72 50,94 10,72 10,28"/>
+              <path d="M50 50 L50 94 M50 50 L10 28 M50 50 L90 28" fill="none"/>
+            </symbol>
+          </defs>
+        </svg>
+
+        <div class="layer layer-glow" data-depth="0.5"></div>
+        <div class="layer layer-grid" data-depth="0.25"></div>
+
+        <!-- far cubes: small, faint, move least -->
+        <div class="cube cube--far" data-depth="0.5" style="right:38%; top:14%; width:46px;"><svg viewBox="0 0 100 100" style="--dur:11s; --delay:-2s;"><use href="#cube"/></svg></div>
+        <div class="cube cube--far cube--hide-sm" data-depth="0.45" style="right:3%; top:46%; width:54px;"><svg viewBox="0 0 100 100" style="--dur:12s; --delay:-5s;"><use href="#cube"/></svg></div>
+        <div class="cube cube--far" data-depth="0.5" style="left:8%; top:80%; width:60px;"><svg viewBox="0 0 100 100" style="--dur:10s; --delay:-7s;"><use href="#cube"/></svg></div>
+
+        <!-- mid cubes -->
+        <div class="cube cube--mid cube--amber" data-depth="0.95" style="right:6%; top:15%; width:110px;"><svg viewBox="0 0 100 100" style="--dur:9s; --delay:-1s;"><use href="#cube"/></svg></div>
+        <div class="cube cube--mid" data-depth="1" style="right:22%; top:62%; width:96px;"><svg viewBox="0 0 100 100" style="--dur:8s; --delay:-4s;"><use href="#cube"/></svg></div>
+        <div class="cube cube--mid cube--hide-sm" data-depth="1.1" style="left:46%; top:76%; width:70px;"><svg viewBox="0 0 100 100" style="--dur:10s; --delay:-6s;"><use href="#cube"/></svg></div>
+
+        <!-- near cubes: large, bright, move most -->
+        <div class="cube cube--near" data-depth="1.7" style="right:14%; top:30%; width:190px;"><svg viewBox="0 0 100 100" style="--dur:10s; --delay:-3s;"><use href="#cube"/></svg></div>
+        <div class="cube cube--near cube--hide-sm" data-depth="1.9" style="right:31%; top:82%; width:130px;"><svg viewBox="0 0 100 100" style="--dur:9s; --delay:-8s;"><use href="#cube"/></svg></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <h1 class="hero-title">Be the college that produces founders</h1>
+        <p class="hero-sub">ionQbe helps colleges launch an entrepreneurship program from the student's second year, connecting students with domain experts across diverse fields and experienced academic mentors to turn their projects into startups and build stronger career opportunities.</p>
+        <a class="btn btn-primary hero-cta" href="mailto:info@ionqbe.com" data-contact="university">Start Building Founders</a>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 2: BENEFITS ===================== -->
+    <section class="benefits" id="benefits">
+      <div class="wrap">
+        <div class="benefits-head">
+          <h2>Grow your university with ionQbe</h2>
+        </div>
+
+        <ul class="benefit-grid">
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9.2 5 2.5 5 5.8"/></svg>
+            </span>
+            <h3>Attract more applicants</h3>
+            <p>Colleges known for student startups stand out. Give parents and applicants a story beyond placement statistics.</p>
+          </li>
+
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M16 7h5v5"/></svg>
+            </span>
+            <h3>Create More Success Stories</h3>
+            <p>Add founders and startups to your placement results, so your graduates&rsquo; success doesn&rsquo;t depend on one hiring season.</p>
+          </li>
+
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5L15 13.5"/></svg>
+            </span>
+            <h3>Showcase your innovation</h3>
+            <p>Keep ready records of student projects, mentoring and startups, as evidence for accreditation and innovation rankings.</p>
+          </li>
+
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><path d="M12 8.4L5.9 15.8M12 8.4l6.1 7.4M7.4 18h9.2"/></svg>
+            </span>
+            <h3>Grow your alumni ecosystem</h3>
+            <p>Student startups become alumni success stories and can bring partners, investors and recruiters closer to your campus.</p>
+          </li>
+
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></svg>
+            </span>
+            <h3>Build lasting institutional value</h3>
+            <p>Student work stops disappearing each semester. Every project is stored, so your college builds a growing library of ideas and products.</p>
+          </li>
+
+          <li class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/><path d="M9.5 18.5h5M10.5 21h3"/></svg>
+            </span>
+            <h3>Support every kind of student idea</h3>
+            <p>Software, IoT, hardware, agriculture, healthcare and more. Domain experts guide each idea from project to startup.</p>
+          </li>
+        </ul>
+
+        <div class="benefits-cta">
+          <!-- Opens the same email draft as the hero button -->
+          <a class="btn btn-primary" href="mailto:info@ionqbe.com" data-contact="university">Start Building Founders</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 3: WHAT WAITING COSTS ===================== -->
+    <section class="missed" id="missed">
+      <div class="wrap">
+        <div class="missed-layout">
+
+          <div class="missed-side">
+            <h2 class="missed-head">Every semester without founders is a missed opportunity.</h2>
+            <div class="missed-close">
+              <p>Start building your founder pipeline before the next batch graduates.</p>
+              <!-- Opens the same email draft as the other buttons -->
+              <a class="btn btn-primary" href="mailto:info@ionqbe.com" data-contact="university">Start Building Founders</a>
+            </div>
+          </div>
+
+          <ul class="missed-list">
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg>
+              </span>
+              <div>
+                <h3>Great student ideas are lost every semester</h3>
+                <p>Projects end with the exam and are forgotten, along with the time, effort and ideas behind them.</p>
+              </div>
+            </li>
+
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h5"/><path d="M15 8l4 4-4 4M19 12H9"/></svg>
+              </span>
+              <div>
+                <h3>Startups that could carry your name start elsewhere</h3>
+                <p>Talented founders build their companies without a connection to your college, and your alumni network misses them.</p>
+              </div>
+            </li>
+
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>
+              </span>
+              <div>
+                <h3>Applicants choose colleges that help them build</h3>
+                <p>Students and parents notice colleges known for startups. Without a story beyond placements, you&rsquo;re harder to tell apart.</p>
+              </div>
+            </li>
+
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14h6M10 17.5h4"/></svg>
+              </span>
+              <div>
+                <h3>Your innovation work is hard to prove</h3>
+                <p>Without records of projects, mentoring and startups, there is little evidence to show for accreditation, rankings or partners.</p>
+              </div>
+            </li>
+
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-dasharray="2 3.2"/></svg>
+              </span>
+              <div>
+                <h3>Your faculty work in isolation</h3>
+                <p>Without a network, professors miss collaborations, shared knowledge and recognition that peers at connected colleges gain.</p>
+              </div>
+            </li>
+
+            <li class="missed-item">
+              <span class="missed-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>
+              </span>
+              <div>
+                <h3>Your graduates depend on a single hiring season</h3>
+                <p>With AI changing hiring, placements alone leave students with no second path, and your outcomes at risk.</p>
+              </div>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+<section class="partners">
+  <div class="partners-container">
+    <h2>Working with Leading Universities in Pune</h2>
+
+    <div class="logo-row">
+      <div class="uni-logo">
+        <img
+          src="images/vit.png"
+          alt="Vishwakarma Institute of Technology, Pune"
+        />
+      </div>
+
+      <div class="uni-logo">
+        <img
+          src="images/pict.jpg"
+          alt="Pune Institute of Computer Technology"
+        />
+      </div>
+
+      <div class="uni-logo">
+        <img
+          src="images/coep.svg"
+          alt="COEP Technological University"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="logo" href="index.html" aria-label="ionQbe home">
+            <!-- LOGO PLACEHOLDER: same logo file as the navbar -->
+            <img src="images/logo.png" alt="ionQbe" width="140" height="40">
+          </a>
+          <p>ionQbe helps students build real startups on campus.</p>
+        </div>
+
+        <div class="foot-contact">
+          <h4>Contact</h4>
+          <a class="mail" href="mailto:info@ionqbe.com">info@ionqbe.com</a>
+          <address>
+            ionQbe Ventures Pvt Ltd<br>
+            207A Saakar Centrum<br>
+            Pune&ndash;Solapur Road, Manjari Bk<br>
+            Pune, Maharashtra 412307<br>
+            India
+          </address>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>&copy; 2026 ionQbe Ventures Pvt Ltd. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navbar.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

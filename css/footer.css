@@ -1,0 +1,68 @@
+/* =========================================================
+   Footer (css/footer.css)
+   Logo and tagline on the left, contact details on the right,
+   centered copyright line at the bottom.
+   ========================================================= */
+.footer {
+  background: var(--deep);
+  color: var(--p1);
+  padding: 64px 0 28px;
+  border-top: 1px solid rgba(196, 181, 253, .2);
+}
+
+.foot-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px 48px;
+}
+
+/* Left: brand */
+.foot-brand { max-width: 360px; }
+.footer .logo img { height: 40px; width: auto; filter: brightness(0) invert(1); } /* white logo on the dark footer */
+.foot-brand p {
+  margin-top: 16px;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: rgba(237, 233, 254, .8);
+}
+
+/* Right: contact */
+.foot-contact h4 {
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  color: var(--p3);
+}
+.foot-contact .mail {
+  display: inline-block;
+  font-weight: 700;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .35);
+  transition: color .15s, border-color .15s;
+}
+.foot-contact .mail:hover { color: var(--amber); border-color: var(--amber); }
+.foot-contact address {
+  margin-top: 16px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(237, 233, 254, .8);
+}
+
+/* Bottom: copyright, centered */
+.foot-bottom {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(196, 181, 253, .2);
+  text-align: center;
+  font-size: 14px;
+  color: rgba(237, 233, 254, .7);
+}
+
+@media (max-width: 600px) {
+  .footer { padding: 48px 0 24px; }
+  .foot-grid { flex-direction: column; gap: 32px; }
+  .foot-bottom { margin-top: 36px; }
+}

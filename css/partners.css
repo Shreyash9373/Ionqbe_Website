@@ -1,0 +1,87 @@
+
+/* Partners Section */
+.partners {
+  padding: 56px 20px;
+  background-color: #F7F5FF;
+  border-bottom: 1px solid #E8E4F0;
+}
+
+.partners-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.partners h2 {
+  font-size: clamp(26px, 3.2vw, 36px);
+  line-height: 1.2;
+  font-weight: 800;
+  color: #1E0B4B;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+/* University Logo Row */
+.logo-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+/* Individual Logo Card */
+.uni-logo {
+  width: 200px;
+  height: 140px;
+  padding: 16px;
+  background-color: #FFFFFF;
+  border: 1px solid #E8E4F0;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.uni-logo:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(40, 30, 80, 0.08);
+}
+
+/* Logo Images */
+.uni-logo img {
+  max-width: 100%;
+  max-height: 110px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .partners {
+    padding: 40px 16px;
+  }
+
+  .partners h2 {
+    font-size: 19px;
+  }
+
+  .logo-row {
+    gap: 16px;
+  }
+
+  .uni-logo {
+    width: 100%;
+    max-width: 280px;
+    height: 120px;
+  }
+
+  .uni-logo img {
+    max-height: 95px;
+  }
+}
